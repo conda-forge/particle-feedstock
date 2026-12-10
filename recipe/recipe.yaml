@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.1.1"
+  version: "1.1.2"
   python_min: "3.11"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/particle/particle-${{ version }}.tar.gz
-  sha256: d7145621969dbb1190b32798357c2695a3b4b5a28380b290ad9efd59530da92b
+  sha256: 9bf093c3a163e123b1889c46ded2d3bf0948575ef9c289b3ff9222c154bcc84a
 
 build:
   number: 0
